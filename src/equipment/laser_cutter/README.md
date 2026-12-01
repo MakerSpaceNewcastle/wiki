@@ -67,9 +67,3 @@ If any of the following happen, immediately stop using the machine, turn off bot
 - Turning off machine and PC
 - Available materials and waste streams in vicinity of machine
 - The need to keep the machine tidy
-
-## Statistics
-
-For those who are curious, the following dashboards are available to show telemetry data from the laser cutter:
-
-- [Overview](https://grafana.makerspace.org.uk/d/aejqxecl8fqioa/hoshiguma3a-overview)
